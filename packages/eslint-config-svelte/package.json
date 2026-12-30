@@ -1,6 +1,6 @@
 {
   "name": "@forsakringskassan/eslint-config-svelte",
-  "version": "15.8.14",
+  "version": "15.15.9",
   "description": "Försäkringskassans eslint shareable svelte config",
   "keywords": [
     "eslint"
@@ -23,16 +23,16 @@
     "test": "tsc"
   },
   "dependencies": {
-    "@typescript-eslint/eslint-plugin": "8.68.0",
-    "@typescript-eslint/parser": "8.68.0",
-    "eslint-plugin-svelte": "3.23.0",
-    "globals": "17.11.0",
-    "svelte-eslint-parser": "1.8.1",
-    "typescript-eslint": "8.68.0"
+    "@typescript-eslint/eslint-plugin": "8.72.2",
+    "@typescript-eslint/parser": "8.72.2",
+    "eslint-plugin-svelte": "3.24.1",
+    "globals": "17.15.1",
+    "svelte-eslint-parser": "1.13.0",
+    "typescript-eslint": "8.72.2"
   },
   "devDependencies": {
-    "@tsconfig/svelte": "5.0.8",
-    "svelte": "5.56.10",
+    "@tsconfig/svelte": "5.0.9",
+    "svelte": "5.63.0",
     "typescript": "npm:@typescript/typescript6@6.0.2"
   },
   "peerDependencies": {

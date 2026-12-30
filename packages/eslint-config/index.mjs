@@ -276,6 +276,7 @@ export default [
                     "unicorn/prefer-array-some",
                     "unicorn/prefer-at",
                     "unicorn/prefer-await",
+                    "unicorn/prefer-continue",
                     "unicorn/prefer-direct-iteration",
                     "unicorn/prefer-dom-node-append",
                     "unicorn/prefer-dom-node-remove",
@@ -352,6 +353,7 @@ export default [
             "unicorn/no-array-callback-reference": "off", // opinionated, prefer to allow passing function references to array methods (and for most part TypeScript will handle this)
             "unicorn/no-array-reduce": "off", // allow usage of reduce()
             "unicorn/no-empty-file": "off",
+            "unicorn/no-asterisk-prefix-in-documentation-comments": "off", // prefer to have asterisk
             "unicorn/no-immediate-mutation": "off",
             "unicorn/no-invalid-argument-count": "off", // does not respect optional parameters (e.g. jsdoc [param])
             "unicorn/no-invalid-fetch-options": "off", // let TypeScript and tests handle this
@@ -361,12 +363,30 @@ export default [
             "unicorn/no-null": "off", // prefer using null over undefined
             "unicorn/no-this-outside-of-class": "off", // disagree somewhat with the rule, flags stateful objects
             "unicorn/no-top-level-assignment-in-function": "off", // would be useful, right now this gives to many errors, maybe enable later
+            "unicorn/no-top-level-side-effects": [
+                "error",
+                {
+                    allow: {
+                        "@forsakringskassan/apimock-express/helpers": [
+                            "defineMock",
+                        ],
+                        "@forsakringskassan/eslint-config": ["defineConfig"],
+                        "html-validate": [
+                            "defineConfig",
+                            "defineFlatConfig",
+                            "defineMetadata",
+                            "definePlugin",
+                        ],
+                    },
+                },
+            ],
             "unicorn/no-unnecessary-polyfills": "off",
             "unicorn/no-unreadable-array-destructuring": "off",
             "unicorn/no-useless-switch-case": "off",
             "unicorn/no-useless-undefined": "off", // opinionated, I prefer to explicitly pass undefined
             "unicorn/prefer-bigint-literals": "off",
             "unicorn/prefer-boolean-return": "off", // creates inconsistent functions when using multiple conditions
+            "unicorn/prefer-combined-guards": "off", // subjective and opinionated
             "unicorn/prefer-dom-node-html-methods": "off", // not baseline as of 2026-07-20 (but should be enabled later)
             "unicorn/prefer-global-this": "off",
             "unicorn/prefer-hoisting-branch-code": "off", // lots of false positives with TypeScript code
@@ -380,6 +400,7 @@ export default [
                 "warn",
                 { checkSetImmediate: true, checkSetTimeout: true },
             ],
+            "unicorn/prefer-set-methods": "off", // baseline 2024, for now we prefer to wait before requiring these methods
             "unicorn/prefer-scoped-selector": "off",
             "unicorn/prefer-simple-condition-first": "off", // too much noise
             "unicorn/prefer-single-call": "off",
@@ -412,8 +433,8 @@ export default [
                 "error",
                 "never",
                 {
-                    css: "always",
-                    json: "always",
+                    ignorePackages: true,
+                    pattern: { css: "always", json: "always" },
                 },
             ],
             "import-x/newline-after-import": "error",
@@ -506,14 +527,17 @@ export default [
     }),
 
     defineConfig({
-        /* pageobjects and selectors are related to components and should always be PascalCase */
+        /* pageobjects and selectors are related to components and should use kebab-case or PascalCase */
         name: "@forsakringskassan/eslint-config/pageobjects",
         files: ["**/*.pageobject.ts", "**/*.selectors.ts"],
         rules: {
             "unicorn/filename-case": [
                 "error",
                 {
-                    case: "pascalCase",
+                    cases: {
+                        kebabCase: true,
+                        pascalCase: true,
+                    },
                     checkDirectories: false,
                 },
             ],
@@ -551,6 +575,16 @@ export default [
             "import-x/order": "off",
         },
     },
+
+    /* This rule is overly strict and gives more false positives than beneficial
+     * errors (including `defineConfig()` in `eslint.config.mjs`) */
+    defineConfig({
+        name: "@forsakringskassan/eslint-config/config-files",
+        files: ["**/*.config.{js,cjs,mjs,ts,cts,mts}"],
+        rules: {
+            "unicorn/no-top-level-side-effects": "off",
+        },
+    }),
 ];
 
 const defaultAppConfig = defineConfig({
@@ -609,30 +643,30 @@ const defaultSandboxConfig = {
  * @param {Config} [override]
  * @returns {Config}
  */
-export function appConfig(override) {
-    return merge(defaultAppConfig, override ?? {});
+export function appConfig(override = {}) {
+    return merge(defaultAppConfig, override);
 }
 
 /**
  * @param {Config} [override]
  * @returns {Config}
  */
-export function docsConfig(override) {
-    return merge(defaultDocsConfig, override ?? {});
+export function docsConfig(override = {}) {
+    return merge(defaultDocsConfig, override);
 }
 
 /**
  * @param {Config} [override]
  * @returns {Config}
  */
-export function examplesConfig(override) {
-    return merge(defaultExampleConfig, override ?? {});
+export function examplesConfig(override = {}) {
+    return merge(defaultExampleConfig, override);
 }
 
 /**
  * @param {Config} [override]
  * @returns {Config}
  */
-export function sandboxConfig(override) {
-    return merge(defaultSandboxConfig, override ?? {});
+export function sandboxConfig(override = {}) {
+    return merge(defaultSandboxConfig, override);
 }

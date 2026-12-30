@@ -1,5 +1,551 @@
 # CHANGELOG
 
+## 15.15.9 (2026-12-27)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-vue to v10.14.0 9f7b458
+
+## 15.15.8 (2026-12-26)
+
+### Bug Fixes
+
+* **deps:** update dependency globals to v17.15.1 ac1c2c3
+
+## 15.15.7 (2026-12-26)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-jest to v29.18.3 7c210f9
+
+## 15.15.6 (2026-12-26)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-import-x to v4.20.4 7eba101
+
+## 15.15.5 (2026-12-23)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-jest to v29.18.2 34cd51e
+
+## 15.15.4 (2026-12-20)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-jest to v29.18.1 d212a9d
+
+## 15.15.3 (2026-12-20)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-import-x to v4.20.3 c25c9a9
+
+## 15.15.2 (2026-12-19)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-cypress to v7.3.0 aaf55d6
+
+## 15.15.1 (2026-12-18)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint to v10.17.0 ffe4cab
+
+## 15.15.0 (2026-12-18)
+
+### Features
+
+* **deps:** update dependency eslint-plugin-unicorn to v81 869b1fc
+
+## 15.14.14 (2026-12-16)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-jest to v29.17.5 33ba397
+
+## 15.14.13 (2026-12-14)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-import-x to v4.19.1 bbd877c
+
+## 15.14.12 (2026-12-13)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-config-prettier to v10.2.0 ([#261](undefined/Forsakringskassan/eslint-config/issues/261)) b074fee
+
+## 15.14.11 (2026-12-13)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-jest to v29.17.4 236e395
+
+## 15.14.10 (2026-12-12)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-cypress to v7.2.1 6ec2770
+
+## 15.14.9 (2026-12-08)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-import-x to v4.19.0 f7d0490
+
+## 15.14.8 (2026-12-08)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-import-resolver-typescript to v4.4.6 1406211
+
+## 15.14.7 (2026-12-05)
+
+### Bug Fixes
+
+* **deps:** update dependency globals to v17.15.0 9082ca8
+
+## 15.14.6 (2026-12-04)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-vue to v10.13.0 b58adea
+
+## 15.14.5 (2026-12-02)
+
+### Bug Fixes
+
+* **deps:** update dependency svelte-eslint-parser to v1.13.0 51d37ea
+
+## 15.14.4 (2026-12-01)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint to v10.16.0 b7b9da3
+
+## 15.14.3 (2026-11-30)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-config-prettier to v10.1.9 e057cd0
+
+## 15.14.2 (2026-11-30)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-jest to v29.17.2 d49cd04
+
+## 15.14.1 (2026-11-29)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-sonarjs to v4.2.3 ([#259](undefined/Forsakringskassan/eslint-config/issues/259)) 50477d7
+
+## 15.14.0 (2026-11-27)
+
+### Features
+
+* **deps:** update dependency eslint-plugin-unicorn to v80 7f41023
+
+## 15.13.23 (2026-11-27)
+
+### Bug Fixes
+
+* **deps:** update dependency svelte-eslint-parser to v1.12.0 5e80d60
+
+## 15.13.22 (2026-11-26)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-cypress to v7.2.0 ac82bcb
+
+## 15.13.21 (2026-11-26)
+
+### Bug Fixes
+
+* **deps:** update dependency svelte-eslint-parser to v1.11.0 ffbce9c
+
+## 15.13.20 (2026-11-25)
+
+### Bug Fixes
+
+* **@forsakringskassan/eslint-config:** ignore packages in css import extension 93dfa8a
+
+## 15.13.19 (2026-11-23)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-cypress to v7.1.0 e9253f0
+
+## 15.13.18 (2026-11-18)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint to v10.15.0 7d7f500
+
+## 15.13.17 (2026-11-18)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-jest to v29.17.1 0abec1b
+
+## 15.13.16 (2026-11-18)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-cypress to v7.0.5 3a99eec
+
+## 15.13.15 (2026-11-13)
+
+### Bug Fixes
+
+* **deps:** update typescript-eslint monorepo to v8.72.2 b2db959
+
+## 15.13.14 (2026-11-13)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-vue to v10.12.1 4e9ae27
+
+## 15.13.13 (2026-11-12)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-cypress to v7.0.4 c675930
+
+## 15.13.12 (2026-11-12)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-import-x to v4.18.1 9aa7c77
+
+## 15.13.11 (2026-11-10)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-svelte to v3.24.1 c8c94c6
+
+## 15.13.10 (2026-11-10)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-import-x to v4.18.0 284d665
+
+## 15.13.9 (2026-11-07)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-cypress to v7.0.3 d14a70f
+
+## 15.13.8 (2026-11-07)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-svelte to v3.24.0 655677a
+
+## 15.13.7 (2026-11-07)
+
+### Bug Fixes
+
+* **deps:** update dependency svelte-eslint-parser to v1.10.1 120a819
+
+## 15.13.6 (2026-11-05)
+
+### Bug Fixes
+
+* **deps:** update dependency globals to v17.14.0 377698a
+
+## 15.13.5 (2026-11-04)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-regexp to v3.3.3 404fc7c
+
+## 15.13.4 (2026-11-03)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint to v10.14.0 ba6cecb
+
+## 15.13.3 (2026-11-01)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-regexp to v3.3.2 9a6c06a
+
+## 15.13.2 (2026-10-30)
+
+### Bug Fixes
+
+* **deps:** update typescript-eslint monorepo to v8.72.1 06a0fb5
+
+## 15.13.1 (2026-10-29)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-vue to v10.12.0 b8fcaa2
+
+## 15.13.0 (2026-10-28)
+
+### Features
+
+* **deps:** update dependency eslint-plugin-unicorn to v79 a98af62
+
+## 15.12.8 (2026-10-27)
+
+### Bug Fixes
+
+* **deps:** update dependency svelte-eslint-parser to v1.10.0 fef6bab
+
+## 15.12.7 (2026-10-26)
+
+### Bug Fixes
+
+* **deps:** update dependency @vitest/eslint-plugin to v1.6.28 20d6642
+
+## 15.12.6 (2026-10-23)
+
+### Bug Fixes
+
+* **deps:** update typescript-eslint monorepo to v8.72.0 74c1464
+
+## 15.12.5 (2026-10-20)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint to v10.13.0 352f28b
+
+## 15.12.4 (2026-10-18)
+
+### Bug Fixes
+
+* **@forsakringskassan/eslint-config:** declare `define*` helpers from `html-validate` as side-effect free c5834e8
+
+## 15.12.3 (2026-10-17)
+
+### Bug Fixes
+
+* **@forsakringskassan/eslint-config:** declare `defineMock()` from `@forsakringskassan/apimock-express` as side-effect free 6163b52
+
+## 15.12.2 (2026-10-17)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-jest to v29.17.0 db6f5a3
+
+## 15.12.1 (2026-10-17)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-prettier to v5.5.7 ed1cf8e
+
+## 15.12.0 (2026-10-16)
+
+### Features
+
+* **deps:** update dependency eslint-plugin-unicorn to v78 9ff0c48
+
+## 15.11.18 (2026-10-16)
+
+### Bug Fixes
+
+* **deps:** update typescript-eslint monorepo to v8.71.2 05e7dcf
+
+## 15.11.17 (2026-10-14)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-jest to v29.16.11 5445a8e
+
+## 15.11.16 (2026-10-13)
+
+### Bug Fixes
+
+* **deps:** update dependency svelte-eslint-parser to v1.9.0 2dd1106
+
+## 15.11.15 (2026-10-13)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-svelte to v3.23.1 4ae7d92
+
+## 15.11.14 (2026-10-08)
+
+### Bug Fixes
+
+* **deps:** update typescript-eslint monorepo to v8.71.1 1fe1ca7
+
+## 15.11.13 (2026-10-08)
+
+### Bug Fixes
+
+* **@forsakringskassan/eslint-config:** disable `unicorn/prefer-set-methods` fcd91dd
+
+## 15.11.12 (2026-10-06)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint to v10.12.0 d9a2b79
+
+## 15.11.11 (2026-10-04)
+
+### Bug Fixes
+
+* **deps:** update dependency globals to v17.13.0 08b83be
+
+## 15.11.10 (2026-10-03)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-tsdoc to v0.5.4 a5bcaae
+
+## 15.11.9 (2026-10-02)
+
+### Bug Fixes
+
+* **@forsakringskassan/eslint-config-vue, @forsakringskassan/eslint-config:** allow pageobject, selectors files with pascal, kebab a2b95e0
+
+## 15.11.8 (2026-10-02)
+
+### Bug Fixes
+
+* **@forsakringskassan/eslint-config-vue:** allow vue sfc pascal, kebab, non-multiword 56a6fde
+
+## 15.11.7 (2026-10-01)
+
+### Bug Fixes
+
+* **deps:** update typescript-eslint monorepo to v8.71.0 ([#242](undefined/Forsakringskassan/eslint-config/issues/242)) 99da3c9
+
+## 15.11.6 (2026-10-01)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-sonarjs to v4.2.2 ([#241](undefined/Forsakringskassan/eslint-config/issues/241)) 4d5afcf
+
+## 15.11.5 (2026-09-27)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-vue to v10.11.1 421153f
+
+## 15.11.4 (2026-09-27)
+
+### Bug Fixes
+
+* **@forsakringskassan/eslint-config:** lower `unicorn/prefer-continue` to a warning 8341f54
+
+## 15.11.3 (2026-09-26)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint to v10.11.0 ba82933
+
+## 15.11.2 (2026-09-26)
+
+### Bug Fixes
+
+* **deps:** update typescript-eslint monorepo to v8.70.1 1a41222
+
+## 15.11.1 (2026-09-25)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-regexp to v3.3.1 7ea0371
+
+## 15.11.0 (2026-09-23)
+
+### Features
+
+* **deps:** update dependency eslint-plugin-unicorn to v76 7fad7c7
+
+## 15.10.0 (2026-09-21)
+
+### Features
+
+* **deps:** update dependency eslint-plugin-unicorn to v75 1951443
+
+## 15.9.12 (2026-09-19)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-sonarjs to v4.2.1 ([#234](undefined/Forsakringskassan/eslint-config/issues/234)) f6733a7
+
+## 15.9.11 (2026-09-19)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-tsdoc to v0.5.3 ([#237](undefined/Forsakringskassan/eslint-config/issues/237)) 9342563
+
+## 15.9.10 (2026-09-16)
+
+### Bug Fixes
+
+* **deps:** update dependency @eslint-community/eslint-plugin-eslint-comments to v4.8.1 f8b4fe7
+
+## 15.9.9 (2026-09-11)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-cypress to v7.0.2 c7b47a0
+
+## 15.9.8 (2026-09-11)
+
+### Bug Fixes
+
+* **deps:** update typescript-eslint monorepo to v8.70.0 a504a20
+
+## 15.9.7 (2026-09-11)
+
+### Bug Fixes
+
+* **deps:** update dependency @eslint-community/eslint-plugin-eslint-comments to v4.8.0 c267d16
+
+## 15.9.6 (2026-09-09)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-vue to v10.11.0 98aa5e2
+
+## 15.9.5 (2026-09-09)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint to v10.10.0 78638d3
+
+## 15.9.4 (2026-09-07)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-regexp to v3.3.0 25dc8f7
+
+## 15.9.3 (2026-09-05)
+
+### Bug Fixes
+
+* **deps:** update dependency globals to v17.12.0 ed8324d
+
+## 15.9.2 (2026-09-04)
+
+### Bug Fixes
+
+* **deps:** update typescript-eslint monorepo to v8.69.0 b59d04b
+
+## 15.9.1 (2026-09-03)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-jest to v29.16.6 5d4ea28
+
+## 15.9.0 (2026-09-01)
+
+### Features
+
+* **deps:** update dependency eslint-plugin-unicorn to v74 8789146
+
 ## 15.8.16 (2026-08-31)
 
 ### Bug Fixes

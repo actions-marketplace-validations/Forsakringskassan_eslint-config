@@ -108,6 +108,6 @@ function unpackArgs(params) {
  * @returns {Config}
  */
 export default function cliConfig(...params) {
-    const [pkg, override] = unpackArgs(params);
-    return merge(getDefaultConfig(pkg), override ?? {});
+    const [pkg, override = {}] = unpackArgs(params);
+    return merge(getDefaultConfig(pkg), override);
 }

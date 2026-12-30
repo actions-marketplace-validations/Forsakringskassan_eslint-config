@@ -1,6 +1,6 @@
 {
   "name": "@forsakringskassan/eslint-config-cypress",
-  "version": "15.8.15",
+  "version": "15.15.9",
   "description": "Försäkringskassans eslint shareable cypress config",
   "keywords": [
     "eslint"
@@ -20,11 +20,11 @@
     "index.d.mts"
   ],
   "dependencies": {
-    "eslint-plugin-cypress": "7.0.1",
+    "eslint-plugin-cypress": "7.3.0",
     "eslint-plugin-mocha": "12.0.2"
   },
   "devDependencies": {
-    "cypress": "15.21.1"
+    "cypress": "16.7.0"
   },
   "peerDependencies": {
     "eslint": "^10.0.0"

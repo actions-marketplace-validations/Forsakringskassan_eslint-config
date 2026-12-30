@@ -141,8 +141,8 @@ const defaultConfig = defineConfig({
  * @param {Config} [override]
  * @returns {Config}
  */
-const config = (tsconfigrootDir, override) => {
-    const merged = merge(defaultConfig, override ?? {});
+const config = (tsconfigrootDir, override = {}) => {
+    const merged = merge(defaultConfig, override);
     merged.languageOptions.parserOptions.tsconfigRootDir =
         tsconfigrootDir ?? process.cwd();
     return merged;

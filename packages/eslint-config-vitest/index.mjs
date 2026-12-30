@@ -60,13 +60,13 @@ const defaultConfig = defineConfig({
         "vitest/no-standalone-expect": "error",
         "vitest/no-test-prefixes": "warn",
         "vitest/no-test-return-statement": "error",
-        "vitest/padding-around-after-all-blocks": "warn",
-        "vitest/padding-around-after-each-blocks": "warn",
-        "vitest/padding-around-before-all-blocks": "warn",
-        "vitest/padding-around-before-each-blocks": "warn",
-        "vitest/padding-around-describe-blocks": "warn",
-        "vitest/padding-around-expect-groups": "off",
-        "vitest/padding-around-test-blocks": "warn",
+        "vitest/padding-around-after-all-blocks": "off", // handled by prettier
+        "vitest/padding-around-after-each-blocks": "off", // handled by prettier
+        "vitest/padding-around-before-all-blocks": "off", // handled by prettier
+        "vitest/padding-around-before-each-blocks": "off", // handled by prettier
+        "vitest/padding-around-describe-blocks": "off", // handled by prettier
+        "vitest/padding-around-expect-groups": "off", // handled by prettier
+        "vitest/padding-around-test-blocks": "off", // handled by prettier
         "vitest/prefer-comparison-matcher": "error",
         "vitest/prefer-equality-matcher": "error",
         "vitest/prefer-expect-assertions": "error",
@@ -117,5 +117,5 @@ const defaultConfig = defineConfig({
  * @param {Config} [override]
  * @returns {Config}
  */
-const config = (override) => merge(defaultConfig, override ?? {});
+const config = (override = {}) => merge(defaultConfig, override);
 export default config;

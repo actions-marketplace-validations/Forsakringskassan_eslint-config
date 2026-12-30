@@ -62,5 +62,5 @@ const defaultConfig = defineConfig({
  * @param {Config} [override]
  * @returns {Config}
  */
-const config = (override) => merge(defaultConfig, override ?? {});
+const config = (override = {}) => merge(defaultConfig, override);
 export default config;

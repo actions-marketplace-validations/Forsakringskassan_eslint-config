@@ -1,6 +1,6 @@
 {
   "name": "@forsakringskassan/eslint-config-vitest",
-  "version": "15.8.11",
+  "version": "15.15.0",
   "description": "Försäkringskassans eslint shareable vitest config",
   "keywords": [
     "eslint",
@@ -21,10 +21,10 @@
     "index.d.mts"
   ],
   "dependencies": {
-    "@vitest/eslint-plugin": "1.6.27"
+    "@vitest/eslint-plugin": "1.6.28"
   },
   "devDependencies": {
-    "vitest": "4.1.11"
+    "vitest": "5.1.2"
   },
   "peerDependencies": {
     "eslint": "^10.0.0"
